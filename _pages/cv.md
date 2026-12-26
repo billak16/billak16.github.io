@@ -1,5 +1,5 @@
 ---
-layout: archive
+layout: single
 title: "CV"
 permalink: /cv/
 author_profile: true
@@ -9,56 +9,17 @@ redirect_from:
 
 {% include base_path %}
 
-Education
-======
-* Ph.D in Version Control Theory, GitHub University, 2018 (expected)
-* M.S. in Jekyll, GitHub University, 2014
-* B.S. in GitHub, GitHub University, 2012
+<div class="kb-cv-actions">
+  <a class="kb-btn kb-btn--primary" href="{{ base_path }}/files/Kellan_Billadeau_CV.pdf" target="_blank" rel="noopener">
+    <i class="fas fa-download" aria-hidden="true"></i> Download CV (PDF)
+  </a>
+  <a class="kb-btn" href="{{ base_path }}/files/Kellan_Billadeau_CV.pdf" target="_blank" rel="noopener">
+    <i class="fas fa-external-link-alt" aria-hidden="true"></i> Open in New Tab
+  </a>
+</div>
 
-Work experience
-======
-* Spring 2024: Academic Pages Collaborator
-  * GitHub University
-  * Duties includes: Updates and improvements to template
-  * Supervisor: The Users
-
-* Fall 2015: Research Assistant
-  * GitHub University
-  * Duties included: Merging pull requests
-  * Supervisor: Professor Hub
-
-* Summer 2015: Research Assistant
-  * GitHub University
-  * Duties included: Tagging issues
-  * Supervisor: Professor Git
-  
-Skills
-======
-* Skill 1
-* Skill 2
-  * Sub-skill 2.1
-  * Sub-skill 2.2
-  * Sub-skill 2.3
-* Skill 3
-
-Publications
-======
-  <ul>{% for post in site.publications reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Talks
-======
-  <ul>{% for post in site.talks reversed %}
-    {% include archive-single-talk-cv.html  %}
-  {% endfor %}</ul>
-  
-Teaching
-======
-  <ul>{% for post in site.teaching reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Service and leadership
-======
-* Currently signed in to 43 different slack teams
+<div class="kb-pdf-embed kb-pdf-embed--image">
+  <a href="{{ base_path }}/files/Kellan_Billadeau_CV.pdf" target="_blank" rel="noopener" aria-label="Open full CV PDF in a new tab">
+    <img src="{{ base_path }}/images/kellan-billadeau-cv.png" alt="Kellan Billadeau CV" />
+  </a>
+</div>

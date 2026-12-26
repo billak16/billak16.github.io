@@ -1,0 +1,368 @@
+# Travel destinations displayed on the interactive map in _pages/about-me.md.
+# Hierarchy: World -> Continent (region) -> Country (country) -> City (id/name).
+
+- id: oak-park
+  name: "Chicago / Oak Park, IL"
+  region: "North America"
+  country: "United States"
+  year: "Hometown"
+  lat: 41.8850
+  lng: -87.7845
+  note: "Born and raised in Oak Park, Illinois, just outside Chicago."
+  photos:
+    - "travel/chicago/img_20230805_212432.jpg"
+    - "travel/chicago/img_20230806_131815.jpg"
+    - "travel/chicago/img_20230806_145208.jpg"
+
+- id: atlanta
+  name: "Atlanta, GA"
+  region: "North America"
+  country: "United States"
+  year: "2022–2027"
+  lat: 33.7756
+  lng: -84.3963
+  note: "Georgia Institute of Technology — B.S. & M.S. Mechanical Engineering."
+  photos:
+    - "travel/georgia/atlanta/atlanta-night.jpg"
+    - "travel/georgia/atlanta/img_20230818_130714.jpg"
+    - "travel/georgia/atlanta/img_20240530_062020.jpg"
+
+- id: san-francisco
+  name: "San Francisco, CA"
+  region: "North America"
+  country: "United States"
+  year: "2025"
+  lat: 37.7749
+  lng: -122.4194
+  note: ""
+  photos:
+    - "travel/san-francisco/img_20250301_180417.jpg"
+    - "travel/san-francisco/img_20250301_194315.jpg"
+
+- id: fort-worth
+  name: "Fort Worth, TX"
+  region: "North America"
+  country: "United States"
+  year: "2026"
+  lat: 32.7897
+  lng: -97.3484
+  note: "Summer 2026 internship & Fort Worth Stockyards."
+  photos:
+    - "travel/fort-worth/pxl_20260613_210230863.mp.jpg"
+    - "travel/fort-worth/pxl_20260805_141441614.mp.jpg"
+    - "travel/fort-worth/pxl_20260805_152532604.jpg"
+
+- id: metz
+  name: "Metz"
+  region: "Europe"
+  country: "France"
+  year: "2022"
+  lat: 49.1193
+  lng: 6.1757
+  note: "Study abroad semester at Georgia Tech Europe."
+  photos:
+    - "travel/france/metz/img_20220821_124753.jpg"
+    - "travel/france/metz/img_20220923_213440.jpg"
+
+- id: paris
+  name: "Paris"
+  region: "Europe"
+  country: "France"
+  year: "2022"
+  lat: 48.8566
+  lng: 2.3522
+  note: ""
+  photos:
+    - "travel/france/paris/img_20220818_152401.jpg"
+    - "travel/france/paris/img_20220929_200805.jpg"
+    - "travel/france/paris/img_20220929_210400.jpg"
+    - "travel/france/paris/img_20220930_145311.jpg"
+    - "travel/france/paris/img_20221021_183631.jpg"
+
+- id: lyon
+  name: "Lyon"
+  region: "Europe"
+  country: "France"
+  year: "2022"
+  lat: 45.7640
+  lng: 4.8357
+  note: ""
+  photos:
+    - "travel/france/lyon/img_20221030_151108.jpg"
+    - "travel/france/lyon/img_20221030_151341.jpg"
+    - "travel/france/lyon/img_20221030_161517.jpg"
+
+- id: reims-strasbourg
+  name: "Reims & Strasbourg"
+  region: "Europe"
+  country: "France"
+  year: "2022"
+  lat: 49.2583
+  lng: 4.0317
+  note: ""
+  photos:
+    - "travel/france/reims.jpg"
+    - "travel/france/reims2.jpg"
+    - "travel/france/strasbourg.jpg"
+
+- id: lorraine
+  name: "Grand Est"
+  region: "Europe"
+  country: "France"
+  year: "2022"
+  lat: 48.4414
+  lng: 5.6761
+  note: "Budling, Domrémy-la-Pucelle, and Colombey-les-Deux-Églises."
+  photos:
+    - "travel/france/budling.jpg"
+    - "travel/france/colombeylesdeuxeglises.jpg"
+    - "travel/france/domremylapucelle.jpg"
+
+- id: trier
+  name: "Trier"
+  region: "Europe"
+  country: "Germany"
+  year: "2022"
+  lat: 49.7499
+  lng: 6.6371
+  note: "Trèves — right across the border from Metz and Luxembourg."
+  photos:
+    - "travel/france/treves.jpg"
+
+- id: luxembourg
+  name: "Luxembourg"
+  region: "Europe"
+  country: "Luxembourg"
+  year: "2022"
+  lat: 49.6116
+  lng: 6.1319
+  note: ""
+  photos:
+    - "travel/luxembourg/img_20221127_115625.jpg"
+    - "travel/luxembourg/img_20221127_121508.jpg"
+    - "travel/luxembourg/img_20221127_163826.jpg"
+
+- id: belgium
+  name: "Brussels & Antwerp"
+  region: "Europe"
+  country: "Belgium"
+  year: "2022"
+  lat: 50.8503
+  lng: 4.3517
+  note: ""
+  photos:
+    - "travel/belgium/brussels.jpg"
+    - "travel/belgium/antwerp.jpg"
+
+- id: uk
+  name: "Wales & England"
+  region: "Europe"
+  country: "United Kingdom"
+  year: "2022"
+  lat: 51.3758
+  lng: -2.3599
+  note: "Bath, Amesbury, Brecon, and Aberdare (Wales)."
+  photos:
+    - "travel/uk/bath.jpg"
+    - "travel/uk/amesbury.jpg"
+    - "travel/uk/brecon.jpg"
+    - "travel/uk/aberdare_wales.jpg"
+
+- id: turin
+  name: "Turin & Ceresole Reale"
+  region: "Europe"
+  country: "Italy"
+  year: "2022"
+  lat: 45.0703
+  lng: 7.6869
+  note: ""
+  photos:
+    - "travel/italy/turin/img_20221031_175811.jpg"
+    - "travel/italy/turin/img_20221101_140453.jpg"
+    - "travel/italy/ceresolereale.jpg"
+    - "travel/italy/ceresolereale2.jpg"
+    - "travel/italy/ceresolereale3.jpg"
+
+- id: genoa
+  name: "Genoa"
+  region: "Europe"
+  country: "Italy"
+  year: "2022"
+  lat: 44.4056
+  lng: 8.9463
+  note: ""
+  photos:
+    - "travel/italy/genoa/img_20221103_111217.jpg"
+    - "travel/italy/genoa/img_20221103_153150.jpg"
+    - "travel/italy/genoa/img_20221103_164308.jpg"
+
+- id: como-milan
+  name: "Lake Como & Milan"
+  region: "Europe"
+  country: "Italy"
+  year: "2022"
+  lat: 45.8081
+  lng: 9.0852
+  note: ""
+  photos:
+    - "travel/italy/como/img_20221104_125325.jpg"
+    - "travel/italy/como/img_20221104_151409.jpg"
+    - "travel/italy/como/img_20221105_111744.jpg"
+    - "travel/italy/milan.jpg"
+
+- id: athens
+  name: "Athens"
+  region: "Europe"
+  country: "Greece"
+  year: "2022"
+  lat: 37.9838
+  lng: 23.7275
+  note: ""
+  photos:
+    - "travel/athens/img_20221118_164703.jpg"
+    - "travel/athens/img_20221119_124106.jpg"
+    - "travel/athens/img_20221119_124944.jpg"
+
+- id: singapore
+  name: "Singapore"
+  region: "Asia"
+  country: "Singapore"
+  year: "2024"
+  lat: 1.3521
+  lng: 103.8198
+  note: "Study abroad semester at Nanyang Technological University (NTU)."
+  photos:
+    - "travel/singapore/img_20240810_120916.jpg"
+    - "travel/singapore/img_20240813_134108.jpg"
+    - "travel/singapore/img_20240824_170046.jpg"
+
+- id: johor-bahru
+  name: "Johor Bahru"
+  region: "Asia"
+  country: "Malaysia"
+  year: "2024"
+  lat: 1.4927
+  lng: 103.7414
+  note: ""
+  photos:
+    - "travel/johor-bahru/img_20240921_210305.jpg"
+    - "travel/johor-bahru/img_20240922_124858.jpg"
+    - "travel/johor-bahru/photo_2024-09-22_21-35-50.jpg"
+
+- id: brisbane
+  name: "Brisbane"
+  region: "Australia"
+  country: "Australia"
+  year: "2024"
+  lat: -27.4705
+  lng: 153.0260
+  note: ""
+  photos:
+    - "travel/brisbane/img-20240910-wa0005.jpg"
+    - "travel/brisbane/img-20240910-wa0022.jpg"
+    - "travel/brisbane/img-20240910-wa0035.jpg"
+
+- id: tokyo
+  name: "Tokyo"
+  region: "Asia"
+  country: "Japan"
+  year: "2024"
+  lat: 35.6762
+  lng: 139.6503
+  note: ""
+  photos:
+    - "travel/japan/tokyo/img_20240928_110311.jpg"
+    - "travel/japan/tokyo/img_20240928_133447.jpg"
+    - "travel/japan/tokyo/img_20240929_152156.jpg"
+
+- id: fujiyoshida
+  name: "Fujiyoshida"
+  region: "Asia"
+  country: "Japan"
+  year: "2024"
+  lat: 35.4875
+  lng: 138.8075
+  note: ""
+  photos:
+    - "travel/japan/fujiyoshida/img_20241001_140515.jpg"
+    - "travel/japan/fujiyoshida/img_20241001_142046.jpg"
+    - "travel/japan/fujiyoshida/img_20241001_142314.jpg"
+
+- id: kyoto
+  name: "Kyoto"
+  region: "Asia"
+  country: "Japan"
+  year: "2024"
+  lat: 35.0116
+  lng: 135.7681
+  note: ""
+  photos:
+    - "travel/japan/kyoto/img_20241002_223651.jpg"
+    - "travel/japan/kyoto/img_20241005_120558.jpg"
+    - "travel/japan/kyoto/img_20241006_072358.jpg"
+
+- id: nara
+  name: "Nara"
+  region: "Asia"
+  country: "Japan"
+  year: "2024"
+  lat: 34.6851
+  lng: 135.8048
+  note: ""
+  photos:
+    - "travel/japan/nara/img_20241004_151354.jpg"
+    - "travel/japan/nara/img_20241004_153859.jpg"
+    - "travel/japan/nara/img_20241004_170626.jpg"
+
+- id: osaka
+  name: "Osaka"
+  region: "Asia"
+  country: "Japan"
+  year: "2024"
+  lat: 34.6937
+  lng: 135.5023
+  note: ""
+  photos:
+    - "travel/japan/osaka/1728271910166.jpg"
+    - "travel/japan/osaka/img_20241006_161906.jpg"
+    - "travel/japan/osaka/img_20241006_164820.jpg"
+
+- id: bangkok
+  name: "Bangkok"
+  region: "Asia"
+  country: "Thailand"
+  year: "2024"
+  lat: 13.7563
+  lng: 100.5018
+  note: ""
+  photos:
+    - "travel/bangkok/img_20241026_113935.jpg"
+    - "travel/bangkok/img_20241026_115040.jpg"
+    - "travel/bangkok/img_20241026_131627.jpg"
+
+- id: asturias
+  name: "Asturias"
+  region: "Asia"
+  country: "Philippines"
+  year: "2024"
+  lat: 10.5667
+  lng: 123.7167
+  note: ""
+  photos:
+    - "travel/philippines/asturias/img_20241116_173016.jpg"
+    - "travel/philippines/asturias/img_20241117_081707.jpg"
+    - "travel/philippines/asturias/img_20241117_100518.jpg"
+    - "travel/philippines/asturias/img_20241117_150008.jpg"
+
+- id: cebu
+  name: "Cebu"
+  region: "Asia"
+  country: "Philippines"
+  year: "2024"
+  lat: 10.3157
+  lng: 123.8854
+  note: ""
+  photos:
+    - "travel/philippines/cebu/img_20241119_165609.jpg"
+    - "travel/philippines/cebu/img_20241119_171501.jpg"
+    - "travel/philippines/cebu/img_20241120_121256.jpg"

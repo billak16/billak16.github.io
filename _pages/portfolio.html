@@ -1,14 +1,36 @@
 ---
-layout: archive
-title: "Portfolio"
+layout: single
+title: ""
 permalink: /portfolio/
-author_profile: true
+author_profile: false
 ---
 
 {% include base_path %}
 
+<div class="kb-research-page">
+  <header class="kb-research-header">
+    <h1 class="kb-research-title">Research</h1>
+    <p class="kb-research-subtitle">Selected LIDAR Lab and graduate research projects in wearable IMU capture, mixed-reality calibration, and human motion forecasting.</p>
+  </header>
 
-{% for post in site.portfolio %}
-  {% include archive-single.html %}
-{% endfor %}
-
+  <div class="kb-research-stack">
+    {% assign featured_slugs = "quest3-moxi-calibration,anticipatory-pelvis-yaw" | split: "," %}
+    {% for slug in featured_slugs %}
+      {% assign project = site.portfolio | where_exp: "p", "p.path contains slug" | first %}
+      {% if project %}
+        <a class="kb-research-banner" href="{{ base_path }}{{ project.url }}">
+          {% if project.thumbnail %}
+            <img class="kb-research-banner__bg" src="{{ base_path }}/images/{{ project.thumbnail }}" alt="" aria-hidden="true" loading="lazy" />
+          {% endif %}
+          <div class="kb-research-banner__scrim"></div>
+          <div class="kb-research-banner__content">
+            <span class="kb-research-banner__eyebrow">{{ project.timeframe }}{% if project.status %} · {{ project.status }}{% endif %}</span>
+            <h2 class="kb-research-banner__title">{{ project.banner_title | default: project.title }}</h2>
+            <p class="kb-research-banner__summary">{{ project.card_summary }}</p>
+            <span class="kb-research-banner__cta">View project &rarr;</span>
+          </div>
+        </a>
+      {% endif %}
+    {% endfor %}
+  </div>
+</div>
