@@ -20,6 +20,6 @@ redirect_from:
 
 <div class="kb-pdf-embed kb-pdf-embed--image">
   <a href="{{ base_path }}/files/Kellan_Billadeau_CV.pdf" target="_blank" rel="noopener" aria-label="Open full CV PDF in a new tab">
-    <img src="{{ base_path }}/images/kellan-billadeau-cv.png" alt="Kellan Billadeau CV" />
+    <img src="{{ base_path }}/images/kellan-billadeau-cv.png?v={{ site.time | date: '%s' }}" alt="Kellan Billadeau CV" />
   </a>
 </div>
